@@ -1,7 +1,7 @@
 {
   "qq_number": "242941639",
   "group_number": "1033674163",
-  "updated_at": "2026-11-27T07:46:15+00:00",
+  "updated_at": "2026-12-05T23:00:20+00:00",
   "skins": [
     {
       "name": "秋の新年快乐鸭",
@@ -524,6 +524,13 @@
       "thumb": "秋の小宅宝.bds_py_26_light_thumb.png",
       "full": "秋の小宅宝.bds_py_26_light_thumb.png",
       "file_id": "0d065a6592d9535e2708da4304230a2e"
+    },
+    {
+      "name": "秋の两小无猜",
+      "file": "秋の两小无猜.bds",
+      "thumb": "秋の两小无猜.bds_py_26_light_thumb.png",
+      "full": "秋の两小无猜.bds_py_26_light_thumb.png",
+      "file_id": "e791e242940f1dc83a8aee9af02c8598"
     }
   ]
 }
