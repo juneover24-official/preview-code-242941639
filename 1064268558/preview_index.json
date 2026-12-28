@@ -1,7 +1,7 @@
 {
   "qq_number": "242941639",
   "group_number": "1064268558",
-  "updated_at": "2026-07-19T13:04:54+00:00",
+  "updated_at": "2026-12-28T19:53:26+00:00",
   "skins": [
     {
       "name": "秋の堆雪人",
@@ -188,6 +188,13 @@
       "file": "秋の美乐蒂甜甜圈.bdi",
       "thumb": "秋の美乐蒂甜甜圈.bdi_py_26_light_thumb.png",
       "full": "秋の美乐蒂甜甜圈.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "秋の我是真的好困鸭",
+      "file": "秋の我是真的好困鸭.bdi",
+      "thumb": "秋の我是真的好困鸭.bdi_py_26_light_thumb.png",
+      "full": "秋の我是真的好困鸭.bdi_py_26_light_thumb.png",
+      "file_id": "8d21b878e4341762df2616cf541e7fbd"
     }
   ]
 }
