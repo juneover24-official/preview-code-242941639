@@ -1,7 +1,7 @@
 {
   "qq_number": "242941639",
   "group_number": "1048539332",
-  "updated_at": "2026-11-01T01:08:00+00:00",
+  "updated_at": "2026-12-28T19:51:21+00:00",
   "skins": [
     {
       "name": "秋の美乐蒂",
@@ -30,13 +30,6 @@
       "thumb": "秋の牛马熊.bdi_py_26_light_thumb.png",
       "full": "秋の牛马熊.bdi_py_26_light_thumb.png",
       "file_id": "ab95208bf7fb571c643fe61a85e46edb"
-    },
-    {
-      "name": "秋の小猫礼物",
-      "file": "秋の小猫礼物.bdi",
-      "thumb": "秋の小猫礼物.bdi_py_26_light_thumb.png",
-      "full": "秋の小猫礼物.bdi_py_26_light_thumb.png",
-      "file_id": "1dd6a4e692b34e8f44c037d182013ab3"
     },
     {
       "name": "秋の小兔乖",
@@ -100,6 +93,13 @@
       "thumb": "秋の蝴蝶妹妹.bdi_py_26_light_thumb.png",
       "full": "秋の蝴蝶妹妹.bdi_py_26_light_thumb.png",
       "file_id": "76e16f15215254ab565857de627b776b"
+    },
+    {
+      "name": "秋の小猫礼物",
+      "file": "秋の小猫礼物.bdi",
+      "thumb": "秋の小猫礼物.bdi_py_26_light_thumb.png",
+      "full": "秋の小猫礼物.bdi_py_26_light_thumb.png",
+      "file_id": "1dd6a4e692b34e8f44c037d182013ab3"
     }
   ]
 }
